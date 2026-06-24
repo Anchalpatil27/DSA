@@ -11,38 +11,66 @@
  */
 class Solution {
 public:
-int findPos(vector<int>&inorder,int element,int n){
-    for(int i=0;i<n;i++){
-        if(inorder[i] == element){
-            return i;
+
+    void createMapping(vector<int>& inorder,
+                       map<int, int>& nodeToIndex,
+                       int n) {
+        for(int i = 0; i < n; i++) {
+            nodeToIndex[inorder[i]] = i;
         }
     }
-    return -1;
-}
-TreeNode* solve(vector<int>&inorder,vector<int>&postorder,int &index,int inorderStart,int inorderEnd,int n){
-    //base case
-    if(index < 0 || inorderStart > inorderEnd){
-        return NULL;
-    }
-    int element = postorder[index--];
-    TreeNode* root = new TreeNode(element);
-    int pos = findPos(inorder,element,n);
-    // IMPORTANT:
-    // Right subtree first, then left subtree
-        root->right = solve(inorder, postorder, index,
-                            pos + 1, inorderEnd, n);
 
-        root->left = solve(inorder, postorder, index,
-                           inorderStart, pos - 1, n);
+    TreeNode* solve(vector<int>& inorder,
+                    vector<int>& postorder,
+                    int& index,
+                    int inorderStart,
+                    int inorderEnd,
+                    int n,
+                    map<int, int>& nodeToIndex) {
+
+        // Base Case
+        if(index < 0 || inorderStart > inorderEnd) {
+            return NULL;
+        }
+
+        int element = postorder[index--];
+        TreeNode* root = new TreeNode(element);
+
+        int pos = nodeToIndex[element];
+
+        // IMPORTANT: Right first, then Left
+        root->right = solve(inorder, postorder,
+                            index,
+                            pos + 1,
+                            inorderEnd,
+                            n,
+                            nodeToIndex);
+
+        root->left = solve(inorder, postorder,
+                           index,
+                           inorderStart,
+                           pos - 1,
+                           n,
+                           nodeToIndex);
 
         return root;
+    }
 
+    TreeNode* buildTree(vector<int>& inorder,
+                        vector<int>& postorder) {
 
-}
-    TreeNode* buildTree(vector<int>& inorder, vector<int>& postorder) {
         int n = inorder.size();
-        int postIndex = n-1;
-        return solve(inorder,postorder,postIndex,0,n-1,n);
-        
+        int postIndex = n - 1;
+
+        map<int, int> nodeToIndex;
+        createMapping(inorder, nodeToIndex, n);
+
+        return solve(inorder,
+                     postorder,
+                     postIndex,
+                     0,
+                     n - 1,
+                     n,
+                     nodeToIndex);
     }
 };
