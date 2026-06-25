@@ -11,36 +11,31 @@
  */
 class Solution {
 public:
-//Morris Trvaersal
+//iterative traversal
     vector<int> inorderTraversal(TreeNode* root) {
+
+        vector<int> ans;
+        stack<TreeNode*> st;
         TreeNode* curr = root;
-        vector<int>res;
 
-        while(curr != NULL){
-            if(curr->left == NULL){
-                res.push_back(curr->val);
-                curr = curr->right;
-            }
-            else{
-                TreeNode* prev = curr->left;
-                while(prev->right != NULL && prev->right != curr){
-                    prev = prev->right;
-                }
-                if(prev->right == NULL){
-                    prev->right = curr;
-                    curr = curr->left;
-                }
-                else{
-                    prev->right = NULL;
-                    res.push_back(curr->val);
-                    curr = curr->right;
-                }
-            
+        while(curr != NULL || !st.empty()) {
+
+            // Step 1: Go to the leftmost node
+            while(curr != NULL) {
+                st.push(curr);
+                curr = curr->left;
             }
 
+            // Step 2: Process top node
+            curr = st.top();
+            st.pop();
+
+            ans.push_back(curr->val);
+
+            // Step 3: Move to right subtree
+            curr = curr->right;
         }
-        return res;
 
-        
+        return ans;
     }
 };
