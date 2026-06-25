@@ -11,37 +11,27 @@
  */
 class Solution {
 public:
-//Morris Traversal
+//iterative using 1 stack
     vector<int> preorderTraversal(TreeNode* root) {
-        vector<int>res;
-        TreeNode* curr = root;
-        while(curr != NULL){
-            //no left child
-            if(curr->left == NULL){
-                res.push_back(curr->val);
-                curr = curr->right;
-            }
-            else{
-                //find predecessor
-                TreeNode* prev = curr->left;
-                while(prev->right != NULL && prev->right != curr){
-                    prev = prev->right;
-                }
-                //find visit;
-                if(prev->right == NULL){
-                    res.push_back(curr->val);
-                    prev->right = curr;
-                    curr = curr->left;
+        vector<int>preorder;
+        if(root == NULL){
+            return preorder;
+        }
+        stack<TreeNode*>st;
+        st.push(root);
+        while(!st.empty()){
+            root = st.top();
+            st.pop();
 
-                }
-                //second visit
-                else{
-                    prev->right = NULL;
-                    curr = curr->right;
-                }
+            preorder.push_back(root->val);
+            if(root->right != NULL){
+                st.push(root->right);
+            }
+            if(root->left != NULL){
+                st.push(root->left);
             }
         }
-        return res;
+        return preorder;
         
     }
 };
