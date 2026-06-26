@@ -21,7 +21,9 @@ void inorder(TreeNode* root,vector<int>&in){
 }
     bool findTarget(TreeNode* root, int k) {
         vector<int>inorderVal;
+        //store inorder->sorted values 
         inorder(root,inorderVal);
+        //use 2 pointer approach to check if pair exists
         int i = 0;
         int j = inorderVal.size()-1;
         while(i < j){
