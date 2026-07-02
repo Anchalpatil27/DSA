@@ -11,12 +11,20 @@ void dfs(vector<vector<char>>&grid,int r,int c,vector<vector<bool>>&visited){
     visited[r][c] = true;
     vector<int>dr = {1,-1,0,0};
     vector<int>dc = {0,0,1,-1};
-    for(int k=0;k < 4;k++){
-        int nr = r + dr[k];
-        int nc = c + dc[k];
-
-        if(isSafe(grid,nr,nc,visited))
-           dfs(grid,nr,nc,visited);
+    queue<pair<int,int>>q;
+    q.push({r,c});
+    visited[r][c] = true;
+    while(!q.empty()){
+        auto[r,c] = q.front();
+        q.pop();
+        for(int k =0;k <4;k++){
+            int newr = r + dr[k];
+            int newc = c + dc[k];
+            if(isSafe(grid,newr,newc,visited)){
+                visited[newr][newc] = true;
+                q.push({newr,newc});
+            }
+        }
     }
 }
     int numIslands(vector<vector<char>>& grid) {
