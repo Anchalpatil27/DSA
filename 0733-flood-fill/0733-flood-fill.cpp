@@ -1,25 +1,32 @@
 class Solution {
 public:
-//using dfs
-
-void dfs(vector<vector<int>>&image,int sr,int sc,int oldColor,int color){
-    if(sr < 0 || sr >= image.size() || sc < 0 || sc >= image[0].size() || image[sr][sc] != oldColor){
-        return;
-    }
-    image[sr][sc] = color;
-
-    dfs(image,sr + 1,sc,oldColor,color);
-    dfs(image,sr-1,sc,oldColor,color);
-    dfs(image,sr,sc + 1,oldColor,color);
-    dfs(image,sr,sc-1,oldColor,color);
-}
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
         if(image[sr][sc] == color){
             return image;
         }
+        vector<pair<int,int>>dir = {{1,0},{-1,0},{0,1},{0,-1}};
+        queue<pair<int,int>>q;
         int oldColor = image[sr][sc];
-        dfs(image,sr,sc,oldColor,color);
+        q.push({sr,sc});
+
+        image[sr][sc] = color;
+
+        while(!q.empty()){
+            pair<int,int>front = q.front();
+            int x = front.first;
+            int y = front.second;
+            q.pop();
+
+            for(pair<int,int>&it : dir){
+                int nx = x + it.first;
+                int ny = y + it.second;
+
+                if(nx >= 0 && nx < image.size() && ny >= 0 && ny <image[0].size() && image[nx][ny] == oldColor){
+                    image[nx][ny] = color;
+                    q.push({nx,ny});
+                }
+            }
+        }
         return image;
-        
     }
 };
