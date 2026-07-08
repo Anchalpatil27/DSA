@@ -1,47 +1,58 @@
 class Solution {
 public:
-//using dfs
-void dfs(string email,unordered_map<string,vector<string>>&adj,unordered_set<string>&vis,vector<string>&mails){
-    vis.insert(email);
-    mails.push_back(email);
-    for(string next : adj[email]){
-        if(!vis.count(next))
-         dfs(next,adj,vis,mails);
-    }
-}
     vector<vector<string>> accountsMerge(vector<vector<string>>& accounts) {
-        unordered_map<string,vector<string>>adj;
-        unordered_map<string,string>emailToName;
+        unordered_map<string,vector<string>>adj; //email->connected emails
+        unordered_map<string,string>emailToName; //map email to acc holders name
+
         //build graph
-        for(auto &acc : accounts){
-            string name = acc[0];
-            for(int i=1;i<acc.size();i++){
-                emailToName[acc[i]] = name;
-                if(i == 1)
-                continue;
-                adj[acc[i]].push_back(acc[i-1]);
-                adj[acc[i-1]].push_back(acc[i]);
+        for(auto &account : accounts){
+            string name = account[0];
+            //store owner name for evry email
+            for(int i=1;i<account.size();i++){
+                emailToName[account[i]] = name;
+            }
+            for(int i=2;i<account.size();i++){
+                string firstMail = account[1];
+                string currMail = account[i];
+
+                adj[firstMail].push_back(currMail);
+                adj[currMail].push_back(firstMail);
             }
         }
-        unordered_set<string>vis;
+        unordered_set<string>visited;
         vector<vector<string>>ans;
-
         for(auto &it : emailToName){
-            string email = it.first;
-            if(vis.count(email))
-             continue;
+            string startMail = it.first;
+            if(visited.count(startMail))
+               continue;
 
             vector<string>mails;
-            dfs(email,adj,vis,mails);
+            queue<string>q;
+            q.push(startMail);
+            visited.insert(startMail);
+
+            //bfs
+            while(!q.empty()){
+                string curr = q.front();
+                q.pop();
+                mails.push_back(curr);
+                for(auto &neighbor : adj[curr]){
+                    if(!visited.count(neighbor)){
+                        visited.insert(neighbor);
+                        q.push(neighbor);
+                    }
+                }
+            } 
             sort(mails.begin(),mails.end());
             vector<string>temp;
-            temp.push_back(emailToName[email]);
-            for(string &mail : mails)
-             temp.push_back(mail);
+            temp.push_back(emailToName[startMail]);
+            for(auto &mail : mails)
+              temp.push_back(mail);
 
-             ans.push_back(temp); 
+            ans.push_back(temp);    
         }
         return ans;
+
         
     }
 };
