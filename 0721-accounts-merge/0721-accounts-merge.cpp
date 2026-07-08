@@ -1,144 +1,47 @@
 class Solution {
-
-    // Disjoint Set (Union Find) Class
-    class DisjointSet {
-        vector<int> rank, parent, size;
-
-    public:
-        // Constructor
-        DisjointSet(int n) {
-            rank.resize(n + 1, 0);
-            parent.resize(n + 1);
-            size.resize(n + 1);
-
-            // Initially every node is its own parent
-            for (int i = 0; i <= n; i++) {
-                parent[i] = i;
-                size[i] = 1;
-            }
-        }
-
-        // Find the ultimate parent (with Path Compression)
-        int findPar(int node) {
-            if (node == parent[node])
-                return node;
-
-            return parent[node] = findPar(parent[node]);
-        }
-
-        // Union by Rank
-        void unionByRank(int u, int v) {
-            int ulp_u = findPar(u);
-            int ulp_v = findPar(v);
-
-            // Already in same component
-            if (ulp_u == ulp_v)
-                return;
-
-            // Attach smaller rank tree under larger rank tree
-            if (rank[ulp_u] < rank[ulp_v]) {
-                parent[ulp_u] = ulp_v;
-            }
-            else if (rank[ulp_v] < rank[ulp_u]) {
-                parent[ulp_v] = ulp_u;
-            }
-            else {
-                parent[ulp_v] = ulp_u;
-                rank[ulp_u]++;
-            }
-        }
-
-        // Union by Size
-        void unionBySize(int u, int v) {
-            int ulp_u = findPar(u);
-            int ulp_v = findPar(v);
-
-            // Already in same component
-            if (ulp_u == ulp_v)
-                return;
-
-            // Attach smaller component to larger component
-            if (size[ulp_u] < size[ulp_v]) {
-                parent[ulp_u] = ulp_v;
-                size[ulp_v] += size[ulp_u];
-            }
-            else {
-                parent[ulp_v] = ulp_u;
-                size[ulp_u] += size[ulp_v];
-            }
-        }
-    };
-
 public:
+//using dfs
+void dfs(string email,unordered_map<string,vector<string>>&adj,unordered_set<string>&vis,vector<string>&mails){
+    vis.insert(email);
+    mails.push_back(email);
+    for(string next : adj[email]){
+        if(!vis.count(next))
+         dfs(next,adj,vis,mails);
+    }
+}
     vector<vector<string>> accountsMerge(vector<vector<string>>& accounts) {
-
-        int n = accounts.size();
-
-        // Create DSU for n accounts
-        DisjointSet ds(n);
-
-        // Map each email to the account index where it first appeared
-        unordered_map<string, int> mapMailNode;
-
-        // Traverse every account
-        for (int i = 0; i < n; i++) {
-
-            // Skip account name (starts from index 1)
-            for (int j = 1; j < accounts[i].size(); j++) {
-
-                string mail = accounts[i][j];
-
-                // First time seeing this email
-                if (mapMailNode.find(mail) == mapMailNode.end()) {
-                    mapMailNode[mail] = i;
-                }
-                else {
-                    // Same email found in another account
-                    // Merge both account indices
-                    ds.unionBySize(i, mapMailNode[mail]);
-                }
+        unordered_map<string,vector<string>>adj;
+        unordered_map<string,string>emailToName;
+        //build graph
+        for(auto &acc : accounts){
+            string name = acc[0];
+            for(int i=1;i<acc.size();i++){
+                emailToName[acc[i]] = name;
+                if(i == 1)
+                continue;
+                adj[acc[i]].push_back(acc[i-1]);
+                adj[acc[i-1]].push_back(acc[i]);
             }
         }
+        unordered_set<string>vis;
+        vector<vector<string>>ans;
 
-        // Stores all emails belonging to each ultimate parent
-        vector<string> mergedMail[n];
+        for(auto &it : emailToName){
+            string email = it.first;
+            if(vis.count(email))
+             continue;
 
-        // Group emails according to their DSU parent
-        for (auto it : mapMailNode) {
+            vector<string>mails;
+            dfs(email,adj,vis,mails);
+            sort(mails.begin(),mails.end());
+            vector<string>temp;
+            temp.push_back(emailToName[email]);
+            for(string &mail : mails)
+             temp.push_back(mail);
 
-            string mail = it.first;
-            int node = ds.findPar(it.second);
-
-            mergedMail[node].push_back(mail);
+             ans.push_back(temp); 
         }
-
-        vector<vector<string>> ans;
-
-        // Prepare final answer
-        for (int i = 0; i < n; i++) {
-
-            // Skip empty groups
-            if (mergedMail[i].empty())
-                continue;
-
-            // Sort emails lexicographically
-            sort(mergedMail[i].begin(), mergedMail[i].end());
-
-            vector<string> temp;
-
-            // Add account holder's name
-            temp.push_back(accounts[i][0]);
-
-            // Add all merged emails
-            for (auto &mail : mergedMail[i])
-                temp.push_back(mail);
-
-            ans.push_back(temp);
-        }
-
-        // Sort final answer (optional, depending on platform)
-        sort(ans.begin(), ans.end());
-
         return ans;
+        
     }
 };
