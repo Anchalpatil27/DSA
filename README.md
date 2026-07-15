@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Anchalpatil27/DSA/tree/master/0200-number-of-islands) |
 | [0721-accounts-merge](https://github.com/Anchalpatil27/DSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Anchalpatil27/DSA/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/Anchalpatil27/DSA/tree/master/0827-making-a-large-island) |
 | [1631-path-with-minimum-effort](https://github.com/Anchalpatil27/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Anchalpatil27/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/Anchalpatil27/DSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Anchalpatil27/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Anchalpatil27/DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Anchalpatil27/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0827-making-a-large-island](https://github.com/Anchalpatil27/DSA/tree/master/0827-making-a-large-island) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Anchalpatil27/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Anchalpatil27/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Anchalpatil27/DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Anchalpatil27/DSA/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
 | [1382-balance-a-binary-search-tree](https://github.com/Anchalpatil27/DSA/tree/master/1382-balance-a-binary-search-tree) |
 | [1631-path-with-minimum-effort](https://github.com/Anchalpatil27/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Anchalpatil27/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -129,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/Anchalpatil27/DSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Anchalpatil27/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Anchalpatil27/DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Anchalpatil27/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0827-making-a-large-island](https://github.com/Anchalpatil27/DSA/tree/master/0827-making-a-large-island) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Anchalpatil27/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -156,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/Anchalpatil27/DSA/tree/master/0200-number-of-islands) |
 | [0721-accounts-merge](https://github.com/Anchalpatil27/DSA/tree/master/0721-accounts-merge) |
+| [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/Anchalpatil27/DSA/tree/master/0827-making-a-large-island) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Anchalpatil27/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Anchalpatil27/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -165,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Anchalpatil27/DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Anchalpatil27/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Anchalpatil27/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Anchalpatil27/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -174,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/Anchalpatil27/DSA/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Anchalpatil27/DSA/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/Anchalpatil27/DSA/tree/master/0827-making-a-large-island) |
 | [1631-path-with-minimum-effort](https://github.com/Anchalpatil27/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Anchalpatil27/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
