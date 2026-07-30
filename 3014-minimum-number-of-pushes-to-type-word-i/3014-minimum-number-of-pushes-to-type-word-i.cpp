@@ -1,16 +1,16 @@
 class Solution {
 public:
     int minimumPushes(string word) {
-        int result = 0;
-        unordered_map<int,int>mpp;
-        int assign_key = 2;
+        vector<int>mpp(26,0);
         for(char &ch : word){
-            if(assign_key > 9){
-            assign_key = 2;
+            mpp[ch-'a']++;
         }
-        mpp[assign_key]++;
-        result += mpp[assign_key];
-        assign_key++;
+        sort(begin(mpp),end(mpp),greater<int>()); //decensing order of freq
+        int result =0;
+        for(int i=0;i<26;i++){
+            int freq = mpp[i];
+            int press = i/8 + 1;
+            result += press*freq;
         }
         return result;
         
