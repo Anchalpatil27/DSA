@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Anchalpatil27/DSA/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Anchalpatil27/DSA/tree/master/1140-stone-game-ii) |
 | [1631-path-with-minimum-effort](https://github.com/Anchalpatil27/DSA/tree/master/1631-path-with-minimum-effort) |
+| [1834-single-threaded-cpu](https://github.com/Anchalpatil27/DSA/tree/master/1834-single-threaded-cpu) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Anchalpatil27/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Anchalpatil27/DSA/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Anchalpatil27/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Anchalpatil27/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Anchalpatil27/DSA/tree/master/1631-path-with-minimum-effort) |
+| [1834-single-threaded-cpu](https://github.com/Anchalpatil27/DSA/tree/master/1834-single-threaded-cpu) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Anchalpatil27/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Anchalpatil27/DSA/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Matrix
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/Anchalpatil27/DSA/tree/master/0455-assign-cookies) |
 | [0721-accounts-merge](https://github.com/Anchalpatil27/DSA/tree/master/0721-accounts-merge) |
+| [1834-single-threaded-cpu](https://github.com/Anchalpatil27/DSA/tree/master/1834-single-threaded-cpu) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Anchalpatil27/DSA/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Anchalpatil27/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 ## Biconnected Component
