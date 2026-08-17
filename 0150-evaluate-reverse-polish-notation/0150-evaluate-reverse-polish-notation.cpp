@@ -1,21 +1,5 @@
 class Solution {
 public:
-int Operate(int a,int b,string token){
-    if(token == "+")
-     return a+b;
-
-     if(token == "-")
-      return a-b;
-
-     if(token == "*")
-     return (long)a*(long)b;
-
-     if(token == "/")
-     return a/b; 
-
-    return -1; 
-
-}
     int evalRPN(vector<string>& tokens) {
         stack<int>st;
         unordered_map<string,function<int(int,int)>>mpp ={
