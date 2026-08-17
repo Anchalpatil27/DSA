@@ -18,6 +18,12 @@ int Operate(int a,int b,string token){
 }
     int evalRPN(vector<string>& tokens) {
         stack<int>st;
+        unordered_map<string,function<int(int,int)>>mpp ={
+            {"+",[](int a,int b) {return a + b;}},
+            {"-",[](int a,int b){return a-b;}},
+            {"*",[](int a,int b) {return (long)a*(long)b;}},
+            {"/",[](int a,int b){return a/b;}},
+        };
         for(string &token : tokens){
             if(token == "+" || token == "-" || token == "*" || token == "/"){
                 int b = st.top();
@@ -26,7 +32,7 @@ int Operate(int a,int b,string token){
                 int a = st.top();
                 st.pop();
 
-                int result = Operate(a,b,token);
+                int result = mpp[token](a,b);
                 st.push(result);
 
             }else{
