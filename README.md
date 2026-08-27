@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Anchalpatil27/DSA/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/Anchalpatil27/DSA/tree/master/0036-valid-sudoku) |
 | [0045-jump-game-ii](https://github.com/Anchalpatil27/DSA/tree/master/0045-jump-game-ii) |
+| [0049-group-anagrams](https://github.com/Anchalpatil27/DSA/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/Anchalpatil27/DSA/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/Anchalpatil27/DSA/tree/master/0057-insert-interval) |
 | [0085-maximal-rectangle](https://github.com/Anchalpatil27/DSA/tree/master/0085-maximal-rectangle) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Anchalpatil27/DSA/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/Anchalpatil27/DSA/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/Anchalpatil27/DSA/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Anchalpatil27/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Anchalpatil27/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/Anchalpatil27/DSA/tree/master/0126-word-ladder-ii) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Anchalpatil27/DSA/tree/master/0049-group-anagrams) |
 | [0126-word-ladder-ii](https://github.com/Anchalpatil27/DSA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Anchalpatil27/DSA/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/Anchalpatil27/DSA/tree/master/0242-valid-anagram) |
@@ -284,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Anchalpatil27/DSA/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Anchalpatil27/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Anchalpatil27/DSA/tree/master/0242-valid-anagram) |
 | [0435-non-overlapping-intervals](https://github.com/Anchalpatil27/DSA/tree/master/0435-non-overlapping-intervals) |
