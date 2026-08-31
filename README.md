@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Anchalpatil27/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0146-lru-cache](https://github.com/Anchalpatil27/DSA/tree/master/0146-lru-cache) |
+| [0206-reverse-linked-list](https://github.com/Anchalpatil27/DSA/tree/master/0206-reverse-linked-list) |
 | [0460-lfu-cache](https://github.com/Anchalpatil27/DSA/tree/master/0460-lfu-cache) |
 ## Stack
 |  |
@@ -404,4 +405,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Anchalpatil27/DSA/tree/master/0347-top-k-frequent-elements) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Anchalpatil27/DSA/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
