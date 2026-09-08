@@ -1,12 +1,13 @@
 class Solution {
 public:
+
     vector<int> twoSum(vector<int>& nums, int target) {
         int n = nums.size();
         unordered_map<int,int>mpp;
         for(int i=0;i<n;i++){
-            int comp = target - nums[i];
-            if(mpp.find(comp) != mpp.end()){
-                return {mpp[comp],i};
+            int cp = target-nums[i];
+            if(mpp.find(cp) != mpp.end()){
+                return {mpp[cp],i};
             }
             mpp[nums[i]] = i;
         }
