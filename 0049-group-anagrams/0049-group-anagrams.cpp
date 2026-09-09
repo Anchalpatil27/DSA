@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
         int n = strs.size();
-        map<string,vector<string>>mpp;
+        unordered_map<string,vector<string>>mpp;
         for(auto str : strs){
             string s = str;
             sort(s.begin(),s.end());
@@ -13,6 +13,8 @@ public:
             ans.push_back(it->second);
         }
         return ans;
+    
+
         
     }
 };
