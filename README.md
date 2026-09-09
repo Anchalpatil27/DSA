@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Anchalpatil27/DSA/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/Anchalpatil27/DSA/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Anchalpatil27/DSA/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Anchalpatil27/DSA/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Anchalpatil27/DSA/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Anchalpatil27/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Anchalpatil27/DSA/tree/master/0242-valid-anagram) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Anchalpatil27/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/Anchalpatil27/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Anchalpatil27/DSA/tree/master/0143-reorder-list) |
+| [0202-happy-number](https://github.com/Anchalpatil27/DSA/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Anchalpatil27/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Anchalpatil27/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/Anchalpatil27/DSA/tree/master/0455-assign-cookies) |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Anchalpatil27/DSA/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anchalpatil27/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0202-happy-number](https://github.com/Anchalpatil27/DSA/tree/master/0202-happy-number) |
 | [0877-stone-game](https://github.com/Anchalpatil27/DSA/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Anchalpatil27/DSA/tree/master/1140-stone-game-ii) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Anchalpatil27/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -477,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Anchalpatil27/DSA/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Anchalpatil27/DSA/tree/master/0202-happy-number) |
 ## Merge Sort
 |  |
 | ------- |
