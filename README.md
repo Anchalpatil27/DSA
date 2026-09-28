@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/Anchalpatil27/DSA/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anchalpatil27/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/Anchalpatil27/DSA/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Anchalpatil27/DSA/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Anchalpatil27/DSA/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/Anchalpatil27/DSA/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Anchalpatil27/DSA/tree/master/0240-search-a-2d-matrix-ii) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anchalpatil27/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Anchalpatil27/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Anchalpatil27/DSA/tree/master/0143-reorder-list) |
+| [0189-rotate-array](https://github.com/Anchalpatil27/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Anchalpatil27/DSA/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Anchalpatil27/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Anchalpatil27/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Anchalpatil27/DSA/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anchalpatil27/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0189-rotate-array](https://github.com/Anchalpatil27/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Anchalpatil27/DSA/tree/master/0202-happy-number) |
 | [0877-stone-game](https://github.com/Anchalpatil27/DSA/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Anchalpatil27/DSA/tree/master/1140-stone-game-ii) |
