@@ -1,21 +1,21 @@
 class Solution {
 public:
     vector<int> sortArrayByParity(vector<int>& nums) {
-        int n = nums.size();
-        vector<int>ans(n);
-        int low =0;
-        int high = n-1;
-        for(int i=0;i<n;i++){
-            if(nums[i] % 2 == 0){
-                ans[low] = nums[i];
+        int low = 0;
+        int high = nums.size() -1;
+        while(low < high){
+            if(nums[low] % 2 == 0){
                 low++;
             }
+            else if(nums[high] % 2 != 0){
+                high--;
+            }
             else{
-                ans[high] = nums[i];
+                swap(nums[low],nums[high]);
+                low++;
                 high--;
             }
         }
-        return ans;
-        
+        return nums;
     }
 };
