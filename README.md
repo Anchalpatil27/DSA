@@ -451,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0829-consecutive-numbers-sum](https://github.com/Anchalpatil27/DSA/tree/master/0829-consecutive-numbers-sum) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Anchalpatil27/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3827-count-monobit-integers](https://github.com/Anchalpatil27/DSA/tree/master/3827-count-monobit-integers) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -520,4 +521,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Anchalpatil27/DSA/tree/master/0169-majority-element) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3827-count-monobit-integers](https://github.com/Anchalpatil27/DSA/tree/master/3827-count-monobit-integers) |
 <!---LeetCode Topics End-->
