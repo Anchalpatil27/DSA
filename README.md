@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Anchalpatil27/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Anchalpatil27/DSA/tree/master/0075-sort-colors) |
 | [0085-maximal-rectangle](https://github.com/Anchalpatil27/DSA/tree/master/0085-maximal-rectangle) |
+| [0088-merge-sorted-array](https://github.com/Anchalpatil27/DSA/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Anchalpatil27/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Anchalpatil27/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0118-pascals-triangle](https://github.com/Anchalpatil27/DSA/tree/master/0118-pascals-triangle) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Anchalpatil27/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anchalpatil27/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Anchalpatil27/DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Anchalpatil27/DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Anchalpatil27/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Anchalpatil27/DSA/tree/master/0143-reorder-list) |
 | [0189-rotate-array](https://github.com/Anchalpatil27/DSA/tree/master/0189-rotate-array) |
@@ -399,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Anchalpatil27/DSA/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Anchalpatil27/DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Anchalpatil27/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Anchalpatil27/DSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Anchalpatil27/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Anchalpatil27/DSA/tree/master/0217-contains-duplicate) |
