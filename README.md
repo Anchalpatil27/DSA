@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anchalpatil27/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Anchalpatil27/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/Anchalpatil27/DSA/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/Anchalpatil27/DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Anchalpatil27/DSA/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/Anchalpatil27/DSA/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/Anchalpatil27/DSA/tree/master/0055-jump-game) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Anchalpatil27/DSA/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/Anchalpatil27/DSA/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Anchalpatil27/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Anchalpatil27/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Anchalpatil27/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Anchalpatil27/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anchalpatil27/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Anchalpatil27/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Anchalpatil27/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Anchalpatil27/DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Anchalpatil27/DSA/tree/master/0141-linked-list-cycle) |
@@ -371,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Anchalpatil27/DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Anchalpatil27/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Anchalpatil27/DSA/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/Anchalpatil27/DSA/tree/master/0085-maximal-rectangle) |
@@ -496,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Anchalpatil27/DSA/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/Anchalpatil27/DSA/tree/master/0085-maximal-rectangle) |
 | [0739-daily-temperatures](https://github.com/Anchalpatil27/DSA/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Anchalpatil27/DSA/tree/master/0853-car-fleet) |
