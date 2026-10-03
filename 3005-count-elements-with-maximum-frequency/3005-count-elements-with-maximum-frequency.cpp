@@ -2,23 +2,21 @@ class Solution {
 public:
     int maxFrequencyElements(vector<int>& nums) {
         int n = nums.size();
-        unordered_map<int,int>count;
+        unordered_map<int,int>mpp;
         for(int i=0;i<n;i++){
-            count[nums[i]]++;
+            mpp[nums[i]]++;
         }
-        //find maximum frequency
-        int maxi = INT_MIN;
-        for(auto it :count){
-            maxi = max(maxi,it.second);
+        int maxFrequency;
+        for(auto it : mpp){
+            maxFrequency = max(maxFrequency,it.second);
 
         }
-        //count all the elements having maximum freq
         int ans = 0;
-        for(auto it : count){
-            if(it.second == maxi){
+        for(auto it : mpp){
+            if(it.second == maxFrequency){
                 ans += it.second;
             }
-        } 
+        }
         return ans;
         
     }
