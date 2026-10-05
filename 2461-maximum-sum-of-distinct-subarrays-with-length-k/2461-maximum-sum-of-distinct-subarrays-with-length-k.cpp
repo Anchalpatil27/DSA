@@ -1,28 +1,30 @@
 class Solution {
 public:
     long long maximumSubarraySum(vector<int>& nums, int k) {
-        unordered_map<int,int>mpp;
+        int n = nums.size();
+        unordered_map<int,int>freq;
         long long sum =0;
-        long long ans =0;
+        long long maxSum =0;
         int left =0;
-        for(int right =0;right < nums.size();right++){
+        for(int right =0;right < n;right++){
             sum += nums[right];
-            mpp[nums[right]]++;
+            freq[nums[right]]++;
 
-            if(right - left + 1 > k){
+            if(right - left + 1 == k){
+                if(freq.size() == k){ //all ele are distinct
+                    maxSum = max(maxSum,sum);
+                }
+                freq[nums[left]]--; //remove left ele
                 sum -= nums[left];
-                mpp[nums[left]]--;
 
-                if(mpp[nums[left]] == 0)
-                  mpp.erase(nums[left]);
+                if(freq[nums[left]] == 0){
+                    freq.erase(nums[left]);
+                }
+                left++;
 
-                left++;  
-            }
-            if(right - left + 1 == k && mpp.size() == k){
-                ans = max(ans,sum);
             }
         }
-        return ans;
+        return maxSum;
         
     }
 };
