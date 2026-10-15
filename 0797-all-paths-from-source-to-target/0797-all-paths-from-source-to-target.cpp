@@ -1,24 +1,29 @@
 class Solution {
 public:
-int target;
-void dfs(vector<vector<int>>&adj,int start,vector<int>&temp,vector<vector<int>>&result){
-    if(start == target){
-        result.push_back(temp);
-        return;
-    }
-    for(int &x : adj[start]){
-        temp.push_back(x);
-        dfs(adj,x,temp,result);
-        temp.pop_back();
-    }
-}
     vector<vector<int>> allPathsSourceTarget(vector<vector<int>>& graph) {
+        int n = graph.size();
+        int source = 0;
+        int target = n-1;
         vector<vector<int>>result;
         vector<int>temp;
-        target = graph.size()-1;
+        queue<vector<int>>que;
         temp.push_back(0);
-        dfs(graph,0,temp,result);
+        que.push(temp);
 
+        while(!que.empty()){
+            vector<int>currPath = que.front();
+            que.pop();
+            int lastNode = currPath.back();
+            if(lastNode == target){
+                result.push_back(currPath);
+            }else{
+                for(int &v : graph[lastNode]){
+                    vector<int>path = currPath;
+                    path.push_back(v);
+                    que.push(path);
+                }
+            }
+        }
         return result;
         
     }
