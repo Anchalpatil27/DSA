@@ -1,18 +1,22 @@
 class Solution {
 public:
-
-void dfs(vector<vector<int>>&rooms,int u,vector<bool>&visited){
-    visited[u] = true;
-    for(int key : rooms[u]){
-        if(!visited[key]){
-            dfs(rooms,key,visited);
-        }
-    }
-}
     bool canVisitAllRooms(vector<vector<int>>& rooms) {
         int n = rooms.size();
         vector<bool>visited(n,false);
-        dfs(rooms,0,visited);
+        queue<int>q;
+        q.push(0);
+        visited[0] = true;
+        while(!q.empty()){
+            int u = q.front();
+            q.pop();
+
+            for(int key : rooms[u]){
+                if(!visited[key]){
+                    visited[key] = true;
+                    q.push(key);
+                }
+            }
+        }
         for(bool x : visited){
             if(x == false) return false;
         }
