@@ -1,24 +1,24 @@
 class Solution {
 public:
-void dfs(vector<vector<int>>&graph,int start,vector<int>&temp,vector<vector<int>>&result){
-    temp.push_back(start);
-    if(start == graph.size()-1){
+int target;
+void dfs(vector<vector<int>>&adj,int start,vector<int>&temp,vector<vector<int>>&result){
+    if(start == target){
         result.push_back(temp);
-
-    }else{
-        for(auto x : graph[start]){
-            dfs(graph,x,temp,result);
-        }
+        return;
     }
-    temp.pop_back();
+    for(int &x : adj[start]){
+        temp.push_back(x);
+        dfs(adj,x,temp,result);
+        temp.pop_back();
+    }
 }
     vector<vector<int>> allPathsSourceTarget(vector<vector<int>>& graph) {
         vector<vector<int>>result;
-        for(int x : graph[0]){
-            vector<int>temp;
-            temp.push_back(0);
-            dfs(graph,x,temp,result);
-        }
+        vector<int>temp;
+        target = graph.size()-1;
+        temp.push_back(0);
+        dfs(graph,0,temp,result);
+
         return result;
         
     }
