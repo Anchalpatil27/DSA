@@ -1,47 +1,39 @@
 class Solution {
 public:
-//using bfs
-bool isSafe(vector<vector<char>>&grid,int r,int c,vector<vector<bool>>&visited){
+bool isvalid(vector<vector<char>>&grid,int i,int j,vector<vector<bool>>&visited){
     int n = grid.size();
     int m = grid[0].size();
 
-    return(r >= 0 && r < n && c >=0 && c < m && grid[r][c] == '1' && !visited[r][c]);
+    return (i >= 0 && i < n && j >= 0 && j < m && grid[i][j] == '1' && !visited[i][j]);
 }
-void dfs(vector<vector<char>>&grid,int r,int c,vector<vector<bool>>&visited){
-    visited[r][c] = true;
-    vector<int>dr = {1,-1,0,0};
-    vector<int>dc = {0,0,1,-1};
-    queue<pair<int,int>>q;
-    q.push({r,c});
-    visited[r][c] = true;
-    while(!q.empty()){
-        auto[r,c] = q.front();
-        q.pop();
-        for(int k =0;k <4;k++){
-            int newr = r + dr[k];
-            int newc = c + dc[k];
-            if(isSafe(grid,newr,newc,visited)){
-                visited[newr][newc] = true;
-                q.push({newr,newc});
-            }
-        }
+void dfs(vector<vector<char>>&grid,int i,int j,vector<vector<bool>>&visited){
+    visited[i][j] = true;
+
+    vector<int>dr = {-1,1,0,0};
+    vector<int>dc = {0,0,-1,1};
+    for(int k=0;k<4;k++){
+        int nr = i + dr[k];
+        int nc = j + dc[k];
+
+        if(isvalid(grid,nr,nc,visited))
+          dfs(grid,nr,nc,visited);
+
     }
 }
     int numIslands(vector<vector<char>>& grid) {
         int n = grid.size();
         int m = grid[0].size();
-
         vector<vector<bool>>visited(n,vector<bool>(m,false));
-        int islands = 0;
-        for(int i=0;i<n;i++){
-            for(int j=0;j<m;j++){
-                if(grid[i][j] == '1' && !visited[i][j] ){
+        int islands =0;
+        for(int i=0;i < n;i++){
+            for(int j=0; j < m;j++){
+                if(grid[i][j] == '1' && !visited[i][j])
+                {
                     dfs(grid,i,j,visited);
                     islands++;
                 }
             }
         }
         return islands;
-        
     }
 };
