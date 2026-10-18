@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Anchalpatil27/DSA/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/Anchalpatil27/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Anchalpatil27/DSA/tree/master/0922-sort-array-by-parity-ii) |
+| [0994-rotting-oranges](https://github.com/Anchalpatil27/DSA/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/Anchalpatil27/DSA/tree/master/0997-find-the-town-judge) |
 | [1140-stone-game-ii](https://github.com/Anchalpatil27/DSA/tree/master/1140-stone-game-ii) |
 | [1631-path-with-minimum-effort](https://github.com/Anchalpatil27/DSA/tree/master/1631-path-with-minimum-effort) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0797-all-paths-from-source-to-target](https://github.com/Anchalpatil27/DSA/tree/master/0797-all-paths-from-source-to-target) |
 | [0827-making-a-large-island](https://github.com/Anchalpatil27/DSA/tree/master/0827-making-a-large-island) |
 | [0841-keys-and-rooms](https://github.com/Anchalpatil27/DSA/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/Anchalpatil27/DSA/tree/master/0994-rotting-oranges) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Anchalpatil27/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/Anchalpatil27/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Anchalpatil27/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -376,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Anchalpatil27/DSA/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/Anchalpatil27/DSA/tree/master/0827-making-a-large-island) |
+| [0994-rotting-oranges](https://github.com/Anchalpatil27/DSA/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/Anchalpatil27/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Anchalpatil27/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Anchalpatil27/DSA/tree/master/3286-find-a-safe-walk-through-a-grid) |
