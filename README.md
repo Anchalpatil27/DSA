@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Anchalpatil27/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Anchalpatil27/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Anchalpatil27/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/Anchalpatil27/DSA/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/Anchalpatil27/DSA/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anchalpatil27/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/Anchalpatil27/DSA/tree/master/0152-maximum-product-subarray) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Anchalpatil27/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Anchalpatil27/DSA/tree/master/0110-balanced-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Anchalpatil27/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0130-surrounded-regions](https://github.com/Anchalpatil27/DSA/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Anchalpatil27/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Anchalpatil27/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/Anchalpatil27/DSA/tree/master/0200-number-of-islands) |
@@ -285,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Anchalpatil27/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0126-word-ladder-ii](https://github.com/Anchalpatil27/DSA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Anchalpatil27/DSA/tree/master/0127-word-ladder) |
+| [0130-surrounded-regions](https://github.com/Anchalpatil27/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Anchalpatil27/DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Anchalpatil27/DSA/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Anchalpatil27/DSA/tree/master/0226-invert-binary-tree) |
@@ -347,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Anchalpatil27/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/Anchalpatil27/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Anchalpatil27/DSA/tree/master/0200-number-of-islands) |
 | [0721-accounts-merge](https://github.com/Anchalpatil27/DSA/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
@@ -376,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Anchalpatil27/DSA/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/Anchalpatil27/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/Anchalpatil27/DSA/tree/master/0085-maximal-rectangle) |
+| [0130-surrounded-regions](https://github.com/Anchalpatil27/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Anchalpatil27/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Anchalpatil27/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/Anchalpatil27/DSA/tree/master/0733-flood-fill) |
