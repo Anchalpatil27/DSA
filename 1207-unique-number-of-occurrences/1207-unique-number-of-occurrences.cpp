@@ -1,20 +1,23 @@
 class Solution {
 public:
     bool uniqueOccurrences(vector<int>& arr) {
+        sort(arr.begin(),arr.end());
         int n = arr.size();
-        unordered_map<int,int>mpp;
-        for(int num : arr){
-            mpp[num]++;
-            
+        vector<int>freq;
+        int i=0,j = 0;
+        while(j < n){
+            while(j < n && arr[i] == arr[j]){
+                j++;
+            }
+            freq.push_back(j-i);
+            i = j;
         }
-        unordered_set<int>st;
-        for(auto it : mpp){
-            if(st.find(it.second) != st.end()){
+        sort(freq.begin(),freq.end());
+        for(int k = 1; k < freq.size();k++){
+            if(freq[k] == freq[k-1]){
                 return false;
             }
-            st.insert(it.second);
         }
         return true;
-        
     }
 };
