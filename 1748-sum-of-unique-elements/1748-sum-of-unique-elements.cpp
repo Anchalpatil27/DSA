@@ -1,15 +1,19 @@
 class Solution {
 public:
     int sumOfUnique(vector<int>& nums) {
-        unordered_map<int,int>mpp;
+        sort(nums.begin(),nums.end());
+        int n = nums.size();
         int sum =0;
-        for(int i=0;i<nums.size();i++){
-            mpp[nums[i]]++;
-        }
-        for(auto it : mpp){
-            if(it.second == 1){
-                sum += it.first;
+        int i =0 ;
+        while(i < n){
+            int j = i+1;
+            while(j < n && nums[i] == nums[j]){
+                j++;
             }
+            if(j - i == 1){
+                sum += nums[i];
+            }
+            i = j;
         }
         return sum;
         
