@@ -2,15 +2,19 @@ class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
         int n = nums.size();
-        int count = 1;
-        for(int i=1;i<n;i++){
-            if(nums[i] != nums[i-1]){
-                nums[count] = nums[i];
-                count++;
+        unordered_set<int>ss;
+        int index = 0;
+        for(int num : nums){
+            if(ss.find(num) == ss.end()){
+                ss.insert(num);
+                nums[index] = num;
+                index++;
+
             }
 
         }
-        return count;
+        return index;
+
         
     }
 };
