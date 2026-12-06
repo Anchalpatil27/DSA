@@ -9,12 +9,10 @@ public:
             mpp[s].push_back(str);
         }
         vector<vector<string>>ans;
-        for(auto it = mpp.begin();it != mpp.end();it++){
+        for(auto it = mpp.begin(); it != mpp.end();it++){
             ans.push_back(it->second);
         }
         return ans;
-    
-
         
     }
 };
