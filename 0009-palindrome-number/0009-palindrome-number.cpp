@@ -1,20 +1,14 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        if(x < 0){
-            return false;
+        long long original = x;
+        long long reverse = 0;
+        while(x > 0){
+            long long digit = x % 10;
+            reverse = reverse*10 + digit;
+            x = x/10;
         }
-        string s = to_string(x);
-        int left = 0;
-        int right = (int)s.size() - 1;
-        while(left < right){
-            if(s[left] != s[right]){
-                return false;
-            }
-            left++;
-            right--;
-        }
-        return true;
+        return reverse == original;
         
     }
 };
