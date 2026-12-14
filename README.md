@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Anchalpatil27/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Anchalpatil27/DSA/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Anchalpatil27/DSA/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/Anchalpatil27/DSA/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anchalpatil27/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Anchalpatil27/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Anchalpatil27/DSA/tree/master/0217-contains-duplicate) |
@@ -502,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anchalpatil27/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Anchalpatil27/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Anchalpatil27/DSA/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/Anchalpatil27/DSA/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Anchalpatil27/DSA/tree/master/0507-perfect-number) |
 | [0829-consecutive-numbers-sum](https://github.com/Anchalpatil27/DSA/tree/master/0829-consecutive-numbers-sum) |
 | [0877-stone-game](https://github.com/Anchalpatil27/DSA/tree/master/0877-stone-game) |
@@ -549,6 +551,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Anchalpatil27/DSA/tree/master/0204-count-primes) |
 | [0829-consecutive-numbers-sum](https://github.com/Anchalpatil27/DSA/tree/master/0829-consecutive-numbers-sum) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Anchalpatil27/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3827-count-monobit-integers](https://github.com/Anchalpatil27/DSA/tree/master/3827-count-monobit-integers) |
@@ -644,4 +647,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Anchalpatil27/DSA/tree/master/0785-is-graph-bipartite) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Anchalpatil27/DSA/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Anchalpatil27/DSA/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Anchalpatil27/DSA/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Anchalpatil27/DSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
