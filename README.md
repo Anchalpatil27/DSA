@@ -278,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Anchalpatil27/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Anchalpatil27/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Anchalpatil27/DSA/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Anchalpatil27/DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Anchalpatil27/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Anchalpatil27/DSA/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Anchalpatil27/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -343,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anchalpatil27/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Anchalpatil27/DSA/tree/master/0049-group-anagrams) |
+| [0125-valid-palindrome](https://github.com/Anchalpatil27/DSA/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/Anchalpatil27/DSA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Anchalpatil27/DSA/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/Anchalpatil27/DSA/tree/master/0205-isomorphic-strings) |
