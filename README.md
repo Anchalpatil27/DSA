@@ -358,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Anchalpatil27/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/Anchalpatil27/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0721-accounts-merge](https://github.com/Anchalpatil27/DSA/tree/master/0721-accounts-merge) |
+| [0796-rotate-string](https://github.com/Anchalpatil27/DSA/tree/master/0796-rotate-string) |
 | [0981-time-based-key-value-store](https://github.com/Anchalpatil27/DSA/tree/master/0981-time-based-key-value-store) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Anchalpatil27/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Anchalpatil27/DSA/tree/master/1903-largest-odd-number-in-string) |
@@ -623,6 +624,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Anchalpatil27/DSA/tree/master/0572-subtree-of-another-tree) |
+| [0796-rotate-string](https://github.com/Anchalpatil27/DSA/tree/master/0796-rotate-string) |
 ## Hash Function
 |  |
 | ------- |
