@@ -15,12 +15,18 @@ char toLowerChar(char ch){
             if(isAlphaNumeric(ch)){
                 cleaned += toLowerChar(ch);
             }
-        }    
-            string reversedString = cleaned;
-            reverse(reversedString.begin(),reversedString.end());
-
-            return cleaned == reversedString;
-
+        }   
+        int left =0 ;
+        int right = cleaned.size() - 1;
+        while(left < right){
+            if(cleaned[left] != cleaned[right]){
+                return false;
+            }
+            left++;
+            right--;
+        } 
+        return true;
+            
         
         
     }
