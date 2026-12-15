@@ -4,15 +4,15 @@ public:
         if(strs.empty()){
             return "";
         }
-        int n = strs.size();
-        sort(strs.begin(),strs.end());
-        const string& first = strs.front();
-        const string& last = strs.back();
-        int length = 0;
-        while(length < first.size() && length < last.size() && first[length] == last[length]){
-            length++;
+        const string& first = strs[0];
+        for(int index = 0;index < first.size();index++){
+            for(int row = 1;row < strs.size();row++){
+                if(index >= strs[row].size() || strs[row][index] != first[index]){
+                    return first.substr(0,index);
+                }
+            }
         }
-        return first.substr(0,length);
+        return first;
         
     }
 };
