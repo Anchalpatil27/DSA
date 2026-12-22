@@ -1,18 +1,22 @@
 class Solution {
 public:
     int peakIndexInMountainArray(vector<int>& arr) {
-        int s = 0;
-        int e = arr.size()-1;
-        int mid = s + (e-s)/2;
-        while(s < e){
-            if(arr[mid] < arr[mid + 1]){
-                s = mid + 1;
-            }else{
-                e = mid;
-            }
-            mid = s + (e-s)/2;
-        }
-        return s;
+       int n = arr.size();
+       for(int i=0;i<n;i++){
+        bool left = true;
+        bool right = true;
+
+        if(i > 0 && arr[i] <= arr[i-1])
+           left = false;
+
+        if(i < n-1 && arr[i] <= arr[i+1])
+           right = false;
+
+
+        if(left && right)
+             return i;    
+       }
+       return 0;
 
         
     }
