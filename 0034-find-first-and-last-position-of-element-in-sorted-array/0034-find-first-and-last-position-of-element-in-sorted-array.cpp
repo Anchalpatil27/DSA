@@ -1,49 +1,19 @@
 class Solution {
 public:
-int findLast(vector<int>&nums,int target){
-    int n = nums.size();
-    int left = 0;
-    int right  = n-1;
-    int last = -1;
-    while(left <= right){
-        int mid = (left + right)/2;
-        if(target == nums[mid]){
-            last = mid;
-            left = mid + 1;
-        }
-        else if(target < nums[mid]){
-            right = mid - 1;
-        }else{
-            left = mid + 1;
-        }
-    }
-    return last;
-}
-int findFirst(vector<int>&nums,int target){
-    int n = nums.size();
-    int left = 0;
-    int right = n-1;
-    int first = -1;
-    while(left <= right){
-        int mid = (left + right)/2;
-        if(target == nums[mid]){
-            first = mid;
-            right = mid - 1;
-        }
-        else if(target < nums[mid]){
-            right = mid - 1;
-        }else{
-            left = mid + 1;
-        }
-    }
-    return first;
-}
     vector<int> searchRange(vector<int>& nums, int target) {
         int n = nums.size();
-        int first = findFirst(nums,target);
-        int last = findLast(nums,target);
+        int first = lower_bound(nums.begin(),nums.end(),target) - nums.begin(); //return index of first number,greater than or equal to x
+        int last = upper_bound(nums.begin(),nums.end
+        (),target)- nums.begin() -1; //return index of first number,greater than x
+
+        //if x is not present
+        if(first == n || nums[first] != target){
+            first = -1;
+            last= -1;
+        }
         vector<int>res = {first,last};
         return res;
+
         
     }
 };
