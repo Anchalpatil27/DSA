@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/Anchalpatil27/DSA/tree/master/0739-daily-temperatures) |
 | [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/Anchalpatil27/DSA/tree/master/0827-making-a-large-island) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Anchalpatil27/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0853-car-fleet](https://github.com/Anchalpatil27/DSA/tree/master/0853-car-fleet) |
 | [0860-lemonade-change](https://github.com/Anchalpatil27/DSA/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Anchalpatil27/DSA/tree/master/0875-koko-eating-bananas) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/Anchalpatil27/DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Anchalpatil27/DSA/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0778-swim-in-rising-water](https://github.com/Anchalpatil27/DSA/tree/master/0778-swim-in-rising-water) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Anchalpatil27/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Anchalpatil27/DSA/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/Anchalpatil27/DSA/tree/master/0981-time-based-key-value-store) |
 | [1382-balance-a-binary-search-tree](https://github.com/Anchalpatil27/DSA/tree/master/1382-balance-a-binary-search-tree) |
@@ -692,4 +694,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Anchalpatil27/DSA/tree/master/0069-sqrtx) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Anchalpatil27/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
