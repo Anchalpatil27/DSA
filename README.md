@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Anchalpatil27/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/Anchalpatil27/DSA/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Anchalpatil27/DSA/tree/master/0853-car-fleet) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Anchalpatil27/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Anchalpatil27/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Depth-First Search
 |  |
@@ -372,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/Anchalpatil27/DSA/tree/master/0721-accounts-merge) |
 | [0796-rotate-string](https://github.com/Anchalpatil27/DSA/tree/master/0796-rotate-string) |
 | [0981-time-based-key-value-store](https://github.com/Anchalpatil27/DSA/tree/master/0981-time-based-key-value-store) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Anchalpatil27/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Anchalpatil27/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Anchalpatil27/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Anchalpatil27/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
