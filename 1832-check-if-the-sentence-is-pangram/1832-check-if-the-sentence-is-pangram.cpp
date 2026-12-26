@@ -1,23 +1,16 @@
 class Solution {
 public:
     bool checkIfPangram(string sentence) {
-        vector<int>arr(26,0);
-         int count = 0;
-        for(char &ch : sentence){
-            int index = ch - 'a';
-           
-            
-            if(arr[index] == 0){
-                arr[index]++; //unique character
-                count++;
-
+        unordered_map<char,int>mp;
+        for(char ch : sentence){
+            mp[ch]++;
+        }
+        for(char ch = 'a';ch <= 'z';ch++){
+            if(mp.find(ch) == mp.end()){
+                return false; //agr char nhi mila to false;
             }
         }
-        if(count == 26){
-            return true;
-        }
-        return false;
-        
+        return true;
         
     }
 };
