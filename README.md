@@ -361,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anchalpatil27/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Anchalpatil27/DSA/tree/master/0014-longest-common-prefix) |
+| [0038-count-and-say](https://github.com/Anchalpatil27/DSA/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Anchalpatil27/DSA/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/Anchalpatil27/DSA/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/Anchalpatil27/DSA/tree/master/0126-word-ladder-ii) |
